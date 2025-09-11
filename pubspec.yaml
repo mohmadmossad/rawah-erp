@@ -3,18 +3,37 @@ description: ERP system for perfumes, watches, and cosmetics
 version: 1.0.0+1
 
 environment:
-  sdk: '^3.9.0'
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.0.5              # إدارة الحالة
+  intl: ^0.18.1                 # تنسيق التواريخ والعملات
+  sqflite: ^2.3.0               # قاعدة بيانات محلية
+  path_provider: ^2.1.2         # الوصول إلى ملفات الجهاز
+  shared_preferences: ^2.2.2    # تخزين الإعدادات
+  flutter_svg: ^2.0.7           # دعم أيقونات SVG
+  charts_flutter: ^0.12.0       # الرسوم البيانية
+  http: ^1.2.1                  # الاتصال بـ APIs
 
 dev_dependencies:
+  flutter_test:
+    sdk: flutter
   flutter_launcher_icons: ^0.9.2
 
 flutter_icons:
   android: true
-  ios: false
+  ios: true
   image_path: "assets/icon.png"
+  adaptive_icon_background: "#ffffff"
+  adaptive_icon_foreground: "assets/icon.png"
 
 flutter:
+  uses-material-design: true
   assets:
     - assets/banner.png
     - assets/icon.png
-
+    - assets/images/
+    - assets/icons/
