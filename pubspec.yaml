@@ -15,7 +15,7 @@ dependencies:
   path_provider: ^2.1.2         # الوصول إلى ملفات الجهاز
   shared_preferences: ^2.2.2    # تخزين الإعدادات
   flutter_svg: ^2.0.7           # دعم أيقونات SVG
-  charts_flutter: ^0.12.0       # الرسوم البيانية
+  fl_chart: ^0.64.0             # الرسوم البيانية الحديثة
   http: ^1.2.1                  # الاتصال بـ APIs
 
 dev_dependencies:
